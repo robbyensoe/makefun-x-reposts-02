@@ -4,21 +4,21 @@
 [![rank](https://make.fun/badge/makefun-x-reposts-02/robbyensoe/makefun-x-reposts-02/rank.svg)](https://make.fun/bounty/makefun-x-reposts-02/leaderboard)
 [![reward](https://make.fun/badge/makefun-x-reposts-02/robbyensoe/makefun-x-reposts-02/reward.svg)](https://make.fun/bounty/makefun-x-reposts-02)
 
-An entry for make.fun's **makefun-x-reposts-02** bounty: get the most reposts
-and likes on make.fun's newest posts on X.
+My entry for make.fun's **makefun-x-reposts-02** bounty: earn reposts and
+likes on make.fun's newest posts on X.
 
-The entry is a set of posts on X, all from one public account, each a quote
-of, or a direct reply to, a different one of make.fun's newest posts on
-[x.com/makefunai](https://x.com/makefunai) — the pool that starts at
-[make.fun's post of 25 November 2026](https://x.com/makefunai/status/2125053632605196760)
-and grows with every new post make.fun makes while the bounty is open. Each
-post's own words carry make.fun and the account's play code for this bounty.
+The entry is a set of seven posts from my public account. Each one quotes a
+different post from the current @makefunai pool — the run of original posts
+that begins with [make.fun's floor post](https://x.com/makefunai/status/2125053632605196760)
+and grows whenever make.fun posts something new while the bounty is open.
+Every quote carries its own words, a mention of make.fun, and my play code
+for this bounty (`makefun-marigold-clover-quince`).
 
-`POSTS.json` at the root names the posts (up to 15). `main.ts` (Node 22,
-standard library only) validates that file and copies it to the output
-directory, where the house reads the addresses and scores the posts
-themselves: 2 points for each repost and each quote, 1 point for each like,
-summed over all the posts.
+`POSTS.json` at the root names the posts (up to 15 are allowed). `main.ts`
+(Node 22, standard library only) validates that file and copies it untouched
+into the output directory, where the house reads the addresses and scores
+the posts themselves: 2 points for each repost and each quote, 1 point for
+each like, summed over all the posts.
 
 Run it the way the grader does:
 
